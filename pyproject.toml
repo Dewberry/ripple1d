@@ -45,8 +45,8 @@ dependencies = [
     "xarray>=2024.11.0",
     "rioxarray>=0.18.1",
     "rashdf>=0.8.2",
-    "typing_extensions==4.14.1",
-    "obstore==0.6.0"
+    "typing_extensions>=4.14.1",
+    "obstore>=0.6.0,<0.7"
 ]
 
 [project.optional-dependencies]
